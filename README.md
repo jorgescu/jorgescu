@@ -6,7 +6,7 @@ My interests span software engineering, distributed systems, AI infrastructure, 
 
 ## Inspectable Systems
 
-A collection of six engineering projects in preparation for public source release.
+A collection of six engineering projects in preparation for public source release. [Read the technical overview and verification boundaries](INSPECTABLE_SYSTEMS.md).
 
 | Project | Focus |
 | --- | --- |
