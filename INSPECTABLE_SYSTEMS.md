@@ -20,7 +20,15 @@ A study using synthetic data separates evaluation partitions and calibration, an
 ## [Drum Interlock Lab](https://github.com/jorgescu/drum-interlock-lab) — embedded control
 A C/WebAssembly simulation of a drum controller exercises safety interlocks and fault injection. In the modeled scenario, opening the door activates a fault. Physical actuator behavior, hardware timing and safety certification are outside the verified scope.
 
-## Verification scope
+## [Field Lab](https://github.com/jorgescu/field-lab) — electromagnetic observability
+
+[Probe the interface](https://jorgescu.github.io/instruments/field-lab/). A one-dimensional Yee solver shows the split into reflected and transmitted waves. Compare the complex reflection against continuum and discrete theory, refine the mesh or inspect a separately recorded two-dimensional Meep cavity. No physical validation or native CST result.
+
+## [Paper Lab](https://github.com/jorgescu/paper-lab) — scientific and epistemic observability
+
+[Trace a claim](https://jorgescu.github.io/instruments/paper-lab/). The Schneider interface and the Liu–Layland scheduling example connect source locations to explicit assumptions, formula checks, solver code, negative results and hash-chained execution events. Browser variants run locally. The [verification report](https://github.com/jorgescu/paper-lab/blob/main/docs/report.md) defines the scope of each comparison.
+
+## Verification scope of the original six projects
 Local source suites were exercised for all six projects. Five achieved repeatable release artifact builds in the final reconstruction; the Faultline benchmark exception is noted above. The standalone source snapshots have been published; hosted CI and anonymous browser demonstrations require separate verification. No production service-level, customer adoption or hardware-validation claims are made.
 
 [Back to the profile](README.md)
