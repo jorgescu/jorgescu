@@ -1,6 +1,6 @@
 # Jorge Escudero Medina
 
-Computer Engineering graduate — Universidad Politécnica de Madrid (2026). Erasmus at Frankfurt University of Applied Sciences.
+Computer Engineering — Universidad Politécnica de Madrid (2026). Erasmus at Frankfurt University of Applied Sciences.
 
 My interests span software engineering, distributed systems, AI infrastructure, embedded and real-time systems, and developer tools. I build experiments that make system behavior inspectable through execution traces, reproducible tests and interactive demonstrations.
 
